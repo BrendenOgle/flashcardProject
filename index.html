@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Project</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1 class="title">Term & Definition &rarr; Flashcards</h1>
+        <div class="row">
+            <div class="termBox">
+                <label>Term</label>
+                <input type="text" id="inputTerm" placeholder="Example: Variable">
+            </div>
+            <div class="definitionBox">
+                <label>Definition</label>
+                <textarea id="definitionInput" placeholder="Example: A container that stores a value"></textarea>
+            </div>
+        </div>
+            
+        <button id="saveTermBtn" class = "buttons" onclick="saveTerm()">Save Term</button>
+        <button id="generateFlashcardsBtn" class="buttons" onclick="generateFlashcards()">Generate Flashcards</button>
+        <button id="clearBtn" class="buttons" onclick="clearCards()">Clear All</button>
+
+        <div>
+            <p id="tip"></p>
+            <div id="flashcards">
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>
